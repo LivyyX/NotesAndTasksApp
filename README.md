@@ -116,6 +116,7 @@ classDiagram
     ITaskObserver <|.. Notifier
 
     SavedSearch o-- "1" ITaskFilter
+    TaskItem <.. ITaskFilter : Matches
     ITaskFilter <|.. StatusFilter
     ITaskFilter <|.. TagFilter
     ITaskFilter <|.. DeadlineFilter
