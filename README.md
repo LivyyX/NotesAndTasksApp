@@ -80,6 +80,7 @@ classDiagram
     }
     class ChangeLog {
         +Entries: IReadOnlyList~string~
+        +GetEntries() List~string~
     }
     class Notifier {
         -_daysBefore: int
@@ -119,22 +120,23 @@ classDiagram
     ITaskFilter <|.. TagFilter
     ITaskFilter <|.. DeadlineFilter
 
-    style IWorkItem fill:#dae8fc
-    style Project fill:#dae8fc
-    style Note fill:#dae8fc
-    style TaskItem fill:#dae8fc
-    style ITaskState fill:#d5e8d4
-    style TodoState fill:#d5e8d4
-    style InProgressState fill:#d5e8d4
-    style DoneState fill:#d5e8d4
-    style ITaskObserver fill:#e1d5e7
-    style ChangeLog fill:#e1d5e7
-    style Notifier fill:#e1d5e7
-    style ITaskFilter fill:#fff2cc
-    style StatusFilter fill:#fff2cc
-    style TagFilter fill:#fff2cc
-    style DeadlineFilter fill:#fff2cc
-    style SavedSearch fill:#fff2cc
+    style IWorkItem fill:#dae8fc,color:#000,stroke:#555
+    style Project fill:#dae8fc,color:#000,stroke:#555
+    style Note fill:#dae8fc,color:#000,stroke:#555
+    style TaskItem fill:#dae8fc,color:#000,stroke:#555
+    style ITaskState fill:#d5e8d4,color:#000,stroke:#555
+    style TodoState fill:#d5e8d4,color:#000,stroke:#555
+    style InProgressState fill:#d5e8d4,color:#000,stroke:#555
+    style DoneState fill:#d5e8d4,color:#000,stroke:#555
+    style ITaskObserver fill:#e1d5e7,color:#000,stroke:#555
+    style ChangeLog fill:#e1d5e7,color:#000,stroke:#555
+    style Notifier fill:#e1d5e7,color:#000,stroke:#555
+    style ITaskFilter fill:#fff2cc,color:#000,stroke:#555
+    style StatusFilter fill:#fff2cc,color:#000,stroke:#555
+    style TagFilter fill:#fff2cc,color:#000,stroke:#555
+    style DeadlineFilter fill:#fff2cc,color:#000,stroke:#555
+    style SavedSearch fill:#fff2cc,color:#000,stroke:#555
+    style Priority fill:#f5f5f5,color:#000,stroke:#555
 ```
 
 Na diagramie nie ma GUI. `MainForm` korzysta z wszystkich tych klas, a do tego sam jest obserwatorem zadań (odświeża widok po każdej zmianie).
@@ -220,7 +222,8 @@ Program.cs   punkt wejścia
 - (-) Powiadomienie idzie tylko przy zmianie stanu. Zmiana terminu czy priorytetu go nie wywołuje, dlatego GUI woła `Notifier` ręcznie po zapisaniu zmian.
 
 **W kodzie:**
-- interfejs i `ChangeLog`: [Observers/ITaskObserver.cs](Observers/ITaskObserver.cs) (klasa `ChangeLog` jest w tym samym pliku, `Observers/ChangeLog.cs` jest pusty)
+- interfejs: [Observers/ITaskObserver.cs](Observers/ITaskObserver.cs)
+- `ChangeLog`: [Observers/ChangeLog.cs](Observers/ChangeLog.cs)
 - `Notifier`: [Observers/Notifier.cs](Observers/Notifier.cs)
 - podmiot: [Domain/TaskItem.cs:45-55](Domain/TaskItem.cs#L45-L55)
 - podpinanie i odpinanie: [Gui/MainForm.cs:392](Gui/MainForm.cs#L392), [Gui/MainForm.cs:457-462](Gui/MainForm.cs#L457-L462)
