@@ -1,0 +1,16 @@
+# Wyniki kompilacji
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+
+# Systemowe
+.DS_Store
+Thumbs.db
