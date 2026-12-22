@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "5WmBUU4+fsg=",
+  "dgSpecHash": "qQNmRPmbbL4=",
   "success": true,
-  "projectFilePath": "c:\\Users\\oliwi\\OneDrive\\Desktop\\NotesAndTasksApp\\NotesAndTasksApp.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "/Users/hubert/Github/projekt_notatkik_ztp/NotesAndTasksApp/NotesAndTasksApp.csproj",
+  "expectedPackageFiles": [
+    "/Users/hubert/.nuget/packages/microsoft.windowsdesktop.app.ref/10.0.3/microsoft.windowsdesktop.app.ref.10.0.3.nupkg.sha512"
+  ],
   "logs": []
 }

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NotesAndTasksApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a73612322230e2ba8c927e4c79ff71ed332e98c6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3eae1b5e9f38a6a44e53a9488c8a138b6fa55ed8")]
 [assembly: System.Reflection.AssemblyProductAttribute("NotesAndTasksApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NotesAndTasksApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
