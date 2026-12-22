@@ -70,9 +70,21 @@ classDiagram
         +Complete(task)
         +GetName() string
     }
-    class TodoState
-    class InProgressState
-    class DoneState
+    class TodoState {
+        +Start(task)
+        +Complete(task)
+        +GetName() string
+    }
+    class InProgressState {
+        +Start(task)
+        +Complete(task)
+        +GetName() string
+    }
+    class DoneState {
+        +Start(task)
+        +Complete(task)
+        +GetName() string
+    }
 
     class ITaskObserver {
         <<interface>>
@@ -80,19 +92,30 @@ classDiagram
     }
     class ChangeLog {
         +Entries: IReadOnlyList~string~
+        +OnTaskChanged(task)
         +GetEntries() List~string~
     }
     class Notifier {
         -_daysBefore: int
+        +OnTaskChanged(task)
     }
 
     class ITaskFilter {
         <<interface>>
         +Matches(task) bool
     }
-    class StatusFilter
-    class TagFilter
-    class DeadlineFilter
+    class StatusFilter {
+        -_stateName: string
+        +Matches(task) bool
+    }
+    class TagFilter {
+        -_tag: string
+        +Matches(task) bool
+    }
+    class DeadlineFilter {
+        -_before: DateTime
+        +Matches(task) bool
+    }
     class SavedSearch {
         +Name: string
         +Filter: ITaskFilter
