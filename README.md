@@ -4,6 +4,10 @@ Projekt na ZTP. Aplikacja okienkowa (C#, WinForms), w której można trzymać no
 
 Autorzy: Oliwia Łankiewicz, Helena Kiśluk, Hubert Parzych
 
+<p align="center"><img src="img/aplikacja.gif" width="846" alt="Aplikacja nie pozwala zacząć zadania, dopóki nie skończy się zadanie, od którego ono zależy. Po zakończeniu pierwszego postęp projektu rośnie do 50%"></p>
+
+Zadanie z zależnością da się zacząć dopiero wtedy, gdy poprzednie jest skończone.
+
 ## Co umie aplikacja
 
 - dodawanie notatek, zadań i podprojektów, każdy element ma kategorię i tagi,
